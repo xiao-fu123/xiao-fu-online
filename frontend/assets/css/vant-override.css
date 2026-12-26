@@ -1,0 +1,28 @@
+:root {
+  --color-primary: #1989fa;
+  --color-success: #07c160;
+  --color-danger: #ee0a24;
+  --color-warning: #ff976a;
+  --color-text: #323233;
+  --color-text-secondary: #969799;
+  --color-border: #ebedf0;
+  --color-bg: #f7f8fa;
+  --radius-base: 8px;
+
+  --van-primary-color: var(--color-primary);
+  --van-success-color: var(--color-success);
+  --van-danger-color: var(--color-danger);
+  --van-warning-color: var(--color-warning);
+  --van-text-color: var(--color-text);
+  --van-text-color-2: var(--color-text-secondary);
+  --van-border-color: var(--color-border);
+  --van-background: var(--color-bg);
+  --van-border-radius-md: var(--radius-base);
+}
+
+body {
+  margin: 0;
+  color: var(--color-text);
+  background: var(--color-bg);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
